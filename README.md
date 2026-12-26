@@ -1,8 +1,8 @@
 # 30 orders · 24 capacity · 5 bots · 2 swapped legs · 1 hash — BotArena
 
-![make.fun rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/jephanz/botarena-replayable-duel-20261226/rank.svg)
-![make.fun reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/jephanz/botarena-replayable-duel-20261226/reward.svg)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-BotArena%20bounty-ffb224)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/jephanz/botarena-replayable-duel-20261226/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/jephanz/botarena-replayable-duel-20261226/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 **BotArena** is a replayable duel arena for autonomous bots. Two bot
 strategies fight over sealed-bid delivery orders; you watch the duel live,
@@ -108,7 +108,10 @@ Order sequence and every bot RNG derive from the duel seed alone. The same
 seed and the same two bots always produce exactly the same duel log, and the
 app shows a short hash of that log on the arena and replay screens. Export a
 duel as JSON, import it anywhere, and the hash check proves it is the same
-duel.
+duel. If two people see the same seed but different hashes, at least one
+of them is looking at a different bot pair or a modified log — the hash
+covers every order, bid, winner and score, so even a single flipped bid
+changes it.
 
 ## Repository layout
 
